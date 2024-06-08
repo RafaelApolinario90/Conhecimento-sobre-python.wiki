@@ -7,8 +7,10 @@
 -   [Quem usa Python?](https://github.com/RafaelApolinario90/Conhecimento-sobre-python/wiki/Indice#quem-usa-python)
 -   [Por que aprender Python?](https://github.com/RafaelApolinario90/Conhecimento-sobre-python/wiki/Indice#por-que-aprender-python)
 
-
-
+<b />
+<b />
+<b />
+<b />
 
 # O que é Python?
 #### *Segundo seu criador:*
